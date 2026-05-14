@@ -1,0 +1,446 @@
+```html
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="robots" content="noindex, nofollow">
+    <title>شحن جواهر فري فاير 2026</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <style>
+        :root{
+            --ff-blue:#00d2ff;
+            --ff-yellow:#ffcc00;
+            --ff-dark:#0a0a0a;
+            --rbx-green:#00b06f;
+        }
+
+        body{
+            font-family:'Cairo',sans-serif;
+            margin:0;
+            background:#000 url('https://wallpaperaccess.com/full/1192803.jpg') no-repeat center center fixed;
+            background-size:cover;
+            color:#fff;
+            overflow-x:hidden;
+        }
+
+        .overlay{
+            min-height:100vh;
+            background:rgba(0,0,0,0.85);
+            display:flex;
+            flex-direction:column;
+            align-items:center;
+            padding:15px;
+        }
+
+        .main-card{
+            background:#1a1a1a;
+            width:100%;
+            max-width:450px;
+            border-radius:20px;
+            box-shadow:0 0 50px rgba(0,210,255,0.4);
+            border:2px solid var(--ff-blue);
+            overflow:hidden;
+            position:relative;
+            color:white;
+        }
+
+        .card-header{
+            background:#000;
+            padding:20px;
+            border-bottom:4px solid var(--ff-yellow);
+            text-align:center;
+        }
+
+        .game-logo{
+            width:160px;
+            filter:drop-shadow(0 0 10px var(--ff-blue));
+        }
+
+        .step{
+            display:none;
+            padding:30px;
+            text-align:center;
+        }
+
+        .active{
+            display:block;
+        }
+
+        .btn-ff{
+            background:linear-gradient(180deg,var(--ff-blue),#0088cc);
+            color:#fff;
+            border:none;
+            padding:18px;
+            border-radius:10px;
+            width:100%;
+            font-size:1.3em;
+            font-weight:900;
+            cursor:pointer;
+        }
+
+        .turbo-spin{
+            width:110px;
+            height:110px;
+            border:10px inset var(--ff-yellow);
+            border-radius:50%;
+            margin:20px auto;
+            animation:spin 0.4s linear infinite;
+        }
+
+        @keyframes spin{
+            100%{
+                transform:rotate(360deg);
+            }
+        }
+
+        .counter-pro{
+            font-size:4em;
+            font-weight:900;
+            color:var(--ff-blue);
+        }
+
+        .console-pro{
+            background:#000;
+            color:#00ff88;
+            padding:15px;
+            font-family:monospace;
+            font-size:0.75em;
+            text-align:left;
+            border-radius:8px;
+            border-left:4px solid var(--ff-yellow);
+            height:60px;
+            overflow:hidden;
+            margin-top:15px;
+        }
+
+        .amt-grid{
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:15px;
+            margin:20px 0;
+        }
+
+        .amt-card{
+            background:#222;
+            padding:15px;
+            border-radius:15px;
+            border:2px solid #333;
+            cursor:pointer;
+            transition:0.2s;
+        }
+
+        .amt-card.selected{
+            border-color:var(--ff-yellow);
+            background:rgba(255,204,0,0.1);
+            transform:scale(1.05);
+        }
+
+        .proof-wall{
+            width:100%;
+            max-width:450px;
+            margin-top:15px;
+        }
+
+        .proof-item{
+            background:rgba(20,20,20,0.9);
+            margin-bottom:10px;
+            padding:12px;
+            border-radius:12px;
+            display:flex;
+            align-items:center;
+            gap:12px;
+            border-left:5px solid var(--ff-blue);
+            color:white;
+        }
+
+        .proof-item img{
+            width:40px;
+            height:40px;
+            border-radius:50%;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="overlay">
+
+    <div class="main-card">
+
+        <div class="card-header">
+            <img src="https://i.postimg.cc/52xPBCvQ/PPny-Cwu.png" class="game-logo">
+        </div>
+
+        <!-- step 1 -->
+
+        <div id="s1" class="step active">
+
+            <h1>مولد الجواهر 2026</h1>
+
+            <p>
+                أسرع نظام لشحن جواهر فري فاير مجانا
+            </p>
+
+            <button class="btn-ff" onclick="nx(2)">
+                ابدأ الآن
+            </button>
+
+        </div>
+
+        <!-- step 2 -->
+
+        <div id="s2" class="step">
+
+            <h2>أدخل ID الحساب</h2>
+
+            <input type="text" id="u"
+            style="width:100%;padding:15px;border-radius:10px;border:none;font-size:18px;text-align:center;"
+            placeholder="ID">
+
+            <button class="btn-ff" onclick="nx(3)" style="margin-top:15px;">
+                استمرار
+            </button>
+
+        </div>
+
+        <!-- step 3 -->
+
+        <div id="s3" class="step">
+
+            <h2>اختر كمية الجواهر</h2>
+
+            <div class="amt-grid">
+
+                <div class="amt-card" onclick="stA(this,1100)">
+                    1100 جوهرة
+                </div>
+
+                <div class="amt-card" onclick="stA(this,2200)">
+                    2200 جوهرة
+                </div>
+
+                <div class="amt-card" onclick="stA(this,3500)">
+                    3500 جوهرة
+                </div>
+
+                <div class="amt-card" onclick="stA(this,5022)">
+                    5022 جوهرة
+                </div>
+
+            </div>
+
+            <button class="btn-ff" onclick="start()">
+                توليد الجواهر
+            </button>
+
+        </div>
+
+        <!-- step 4 -->
+
+        <div id="s4" class="step">
+
+            <h2 id="stT">جاري الاتصال بالسيرفر...</h2>
+
+            <div class="turbo-spin" id="spn"></div>
+
+            <div id="cntW" style="display:none;">
+
+                <div class="counter-pro" id="mC">0</div>
+
+                <div style="color:var(--ff-yellow);font-weight:900;">
+                    تم الاستخراج
+                </div>
+
+            </div>
+
+            <div class="console-pro" id="con"></div>
+
+        </div>
+
+        <!-- step 5 -->
+
+        <div id="s5" class="step">
+
+            <h2 style="color:var(--ff-yellow);">
+                تحقق للحصول على الجواهر
+            </h2>
+
+            <p>
+                الحساب:
+                <b id="fU"></b>
+            </p>
+
+            <div style="background:#222;border:2px dashed var(--ff-blue);padding:20px;border-radius:15px;margin:15px 0;">
+
+                <b id="fA"
+                style="font-size:2.5em;color:var(--ff-blue);">
+                </b>
+
+            </div>
+
+            <button class="btn-ff"
+            style="background:var(--rbx-green);"
+            onclick="_vH()">
+
+                تحقق الآن
+
+            </button>
+
+        </div>
+
+    </div>
+
+    <div class="proof-wall" id="pW"></div>
+
+</div>
+
+<script>
+
+let sA = 0;
+
+function nx(n){
+
+    if(n===3 && !document.getElementById('u').value){
+        return;
+    }
+
+    document.querySelectorAll('.step').forEach(s=>{
+        s.classList.remove('active');
+    });
+
+    document.getElementById('s'+n).classList.add('active');
+}
+
+function stA(e,v){
+
+    sA = v;
+
+    document.querySelectorAll('.amt-card').forEach(c=>{
+        c.classList.remove('selected');
+    });
+
+    e.classList.add('selected');
+}
+
+function start(){
+
+    if(sA===0){
+        return;
+    }
+
+    nx(4);
+
+    const l = [
+        "جاري الاتصال...",
+        "البحث عن الحساب...",
+        "تجهيز الجواهر...",
+        "تم بنجاح"
+    ];
+
+    let i = 0;
+
+    let it = setInterval(()=>{
+
+        if(i < l.length){
+
+            document.getElementById('con').innerHTML += "> " + l[i] + "<br>";
+
+            i++;
+
+        }else{
+
+            clearInterval(it);
+
+            document.getElementById('spn').style.display='none';
+
+            document.getElementById('cntW').style.display='block';
+
+            let c = 0;
+
+            let cI = setInterval(()=>{
+
+                c += Math.floor(sA/15);
+
+                if(c >= sA){
+
+                    c = sA;
+
+                    clearInterval(cI);
+
+                    setTimeout(()=>{
+
+                        document.getElementById('fU').innerText =
+                        document.getElementById('u').value;
+
+                        document.getElementById('fA').innerText =
+                        "+" + c.toLocaleString() + " جوهرة";
+
+                        nx(5);
+
+                    },1000);
+                }
+
+                document.getElementById('mC').innerText =
+                c.toLocaleString();
+
+            },30);
+        }
+
+    },500);
+}
+
+/* رابط العروض الجديد */
+
+function _vH(){
+
+    window.location.href =
+    "https://checkmyapp.store/cl/i/rnelj4";
+}
+
+/* اثباتات */
+
+const uP = [
+    {n:"Mohamed_FF",a:"5,022"},
+    {n:"ID_Maroc_212",a:"2,200"},
+    {n:"Simo_King",a:"3,500"}
+];
+
+setInterval(()=>{
+
+    const u = uP[Math.floor(Math.random()*uP.length)];
+
+    const w = document.getElementById('pW');
+
+    const d = document.createElement('div');
+
+    d.className = "proof-item";
+
+    d.innerHTML =
+    `<img src="https://i.pravatar.cc/100?u=${u.n}">
+    <span>
+    <b>${u.n}</b>
+    حصل على
+    <b style="color:var(--ff-blue)">
+    ${u.a}
+    </b>
+    جوهرة
+    </span>`;
+
+    w.prepend(d);
+
+    if(w.children.length > 3){
+        w.lastElementChild.remove();
+    }
+
+},4000);
+
+</script>
+
+</body>
+</html>
+```
